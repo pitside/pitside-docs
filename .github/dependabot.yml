@@ -14,3 +14,11 @@ updates:
         applies-to: version-updates
         patterns:
           - "*"
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'monthly'
+    groups:
+      actions-deps:
+        patterns:
+          - '*'
