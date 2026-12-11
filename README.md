@@ -9,7 +9,7 @@
 Before you begin, ensure you have the following installed:
 
 - [Node.js](https://nodejs.org/en/download/) 20 or newer
-- npm (package managers)
+- [pnpm](https://pnpm.io/installation) (the version is pinned in `package.json`)
 
 ### Installation
 
@@ -23,7 +23,7 @@ cd pitside-docs
 2. Install the dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### Running Docusaurus
@@ -31,14 +31,14 @@ npm install
 To start the development server, run:
 
 ```bash
-npm run docs:dev
+pnpm docs:dev
 ```
 
 To build the static site into `build/` and preview it, run:
 
 ```bash
-npm run docs:build
-npm run docs:preview
+pnpm docs:build
+pnpm docs:preview
 ```
 
 ### Project layout
