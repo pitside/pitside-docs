@@ -8,7 +8,8 @@
     "docs:clear": "docusaurus clear",
     "typecheck": "tsc",
     "format:check": "prettier . --check",
-    "format:write": "prettier . --write"
+    "format:write": "prettier . --write",
+    "docs:deploy": "cf deploy build"
   },
   "dependencies": {
     "@docusaurus/core": "^3.10.2",
@@ -25,6 +26,7 @@
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
+    "cf": "^1.1.0",
     "prettier": "^3.9.10",
     "typescript": "~7.0.2"
   },
@@ -41,6 +43,6 @@
     ]
   },
   "engines": {
-    "node": ">=20.0"
+    "node": ">=22.19"
   }
 }

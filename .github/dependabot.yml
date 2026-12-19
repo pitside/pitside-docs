@@ -10,7 +10,7 @@ updates:
     schedule:
       interval: "weekly"
     groups:
-      all-version-bumps:
+      deps:
         applies-to: version-updates
         patterns:
           - "*"

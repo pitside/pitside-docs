@@ -49,3 +49,18 @@ pnpm docs:preview
 - `src/css/custom.css` - theme colors and global styles
 - `static/` - files copied as-is, such as the logos
 - `docusaurus.config.ts` - site configuration
+
+### Deploying
+
+Pushes to `main` deploy automatically through the
+[Deploy workflow](.github/workflows/deploy.yaml), which builds the site and
+deploys `build/` to Cloudflare Workers with the [`cf` CLI](https://github.com/cloudflare/cf).
+Worker settings live in `cloudflare.config.ts`.
+
+To deploy by hand, build first and then deploy (`cf` asks you to log in if
+`CLOUDFLARE_API_TOKEN` isn't set):
+
+```bash
+pnpm docs:build
+pnpm docs:deploy
+```
