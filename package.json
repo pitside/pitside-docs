@@ -27,7 +27,7 @@
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
     "cf": "^1.1.0",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.3",
     "typescript": "~7.0.2"
   },
   "browserslist": {
