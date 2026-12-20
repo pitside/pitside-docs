@@ -1,4 +1,5 @@
 allowBuilds:
-  "@swc/core": false
-  core-js: false
-  workerd: false
+  "@swc/core": true
+  core-js: true
+  lefthook: true
+  workerd: true

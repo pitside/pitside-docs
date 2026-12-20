@@ -26,6 +26,12 @@ cd pitside-docs
 pnpm install
 ```
 
+This also installs [Lefthook](https://lefthook.dev/) and sets up the git hooks defined in `lefthook.yml`, which format and lint the code before each commit. If the hooks aren't running, install them manually:
+
+```bash
+pnpm exec lefthook install
+```
+
 ### Running Docusaurus
 
 To start the development server, run:

@@ -8,7 +8,7 @@
     "docs:clear": "docusaurus clear",
     "typecheck": "tsc",
     "format:check": "prettier . --check",
-    "format:write": "prettier . --write",
+    "format": "prettier . --write",
     "docs:deploy": "cf deploy build"
   },
   "dependencies": {
@@ -27,6 +27,7 @@
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
     "cf": "^1.1.0",
+    "lefthook": "^2.3.3",
     "prettier": "^3.10.3",
     "typescript": "~7.0.2"
   },
